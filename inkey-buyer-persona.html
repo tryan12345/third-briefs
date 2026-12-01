@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The INKEY List Buyer Persona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--tomato:#F7674C;--citron:#F7FE9C;--lime:#B4EFA8;--turquoise:#C7EAEA;--pink:#E48CF9;--lavender:#BAB7F9;--warmgray:#CBCEC8;--plum:#841C46;--ink:#0A0A0A;--white:#FFFFFF;--gray:#6B6B6B;--gray-dark:#A8A8A8;--line:1.5px solid var(--ink);--radius:14px;--radius-pill:999px;--font-sans:'Inter Tight',Arial,sans-serif;--font-mono:'Martian Mono','Courier New',monospace;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+.wide .wrap{max-width:1180px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.wordmark{font-family:var(--font-sans);font-weight:700;font-size:24px;letter-spacing:-.02em;margin:0}
+.tagline{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.02em;margin:0}
+@media(max-width:639px){.tagline{display:none}}
+.hero{background:var(--tomato);padding-bottom:48px}
+.hero .pill{margin-top:44px}
+.hero h1{font-weight:400;letter-spacing:-.02em;line-height:1.03;font-size:clamp(40px,8vw,72px);margin:16px 0 0}
+.hero .lede{font-size:clamp(17px,2.2vw,20px);max-width:62ch;margin:18px 0 0}
+section{padding:48px 0}
+@media(min-width:640px){section{padding:64px 0}}
+.g-citron{background:var(--citron)}.g-lime{background:var(--lime)}.g-turquoise{background:var(--turquoise)}.g-pink{background:var(--pink)}.g-lavender{background:var(--lavender)}.g-warm{background:var(--warmgray)}.g-white{background:var(--white)}
+.dark{background:var(--ink);color:var(--white)}
+.eyebrow{font-family:var(--font-mono);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.02em;margin:0 0 12px}
+.dark .eyebrow{color:var(--lime)}
+h2.title{font-weight:400;letter-spacing:-.02em;line-height:1.08;font-size:clamp(28px,5vw,44px);margin:0 0 14px;max-width:24ch}
+.lede2{font-size:17px;max-width:66ch;margin:0 0 22px}
+.card{background:var(--white);border:var(--line);border-radius:var(--radius);padding:20px;margin:0 0 14px;color:var(--ink)}
+@media(min-width:640px){.card{padding:26px}}
+.card.ink{background:var(--ink);color:var(--white)}
+.dark .card{background:#141414;border-color:#3a3a3a;color:var(--white)}
+.card h3{font-family:var(--font-sans);font-weight:600;font-size:20px;line-height:1.25;letter-spacing:-.01em;margin:0 0 10px}
+.card h4{font-family:var(--font-mono);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.02em;margin:20px 0 8px;color:var(--gray)}
+.dark .card h4,.card.ink h4{color:var(--gray-dark)}
+.card p{margin:0 0 12px}.card p:last-child{margin-bottom:0}
+.meta{font-size:15px;color:#333}.dark .meta,.card.ink .meta{color:#CFCFCF}
+.pill{display:inline-block;font-family:var(--font-mono);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.02em;border:var(--line);border-radius:var(--radius-pill);padding:4px 12px;white-space:nowrap;background:var(--lavender);color:var(--ink)}
+.p-citron{background:var(--citron)}.p-lime{background:var(--lime)}.p-turq{background:var(--turquoise)}.p-pink{background:var(--pink)}.p-lav{background:var(--lavender)}.p-tomato{background:var(--tomato)}.p-white{background:var(--white)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media(min-width:1024px){.grid.c4{grid-template-columns:repeat(4,1fr)}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin:0 0 16px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--white);border:var(--line);border-radius:var(--radius);padding:16px}
+.stat .n{font-weight:600;font-size:clamp(24px,4vw,34px);letter-spacing:-.02em;line-height:1.05}
+.stat .l{font-family:var(--font-mono);font-size:10px;font-weight:600;text-transform:uppercase;margin-top:10px;line-height:1.5}
+.stat .n.hot{color:var(--tomato)}
+.stat-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #D9D9D9;font-size:15px}
+.stat-row:last-child{border-bottom:none}
+.stat-row .k{color:#333}.stat-row .v{font-weight:600;text-align:right}
+.metric{font-weight:600;font-size:clamp(36px,6vw,52px);letter-spacing:-.03em;line-height:1;margin:10px 0 8px;color:var(--tomato)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:4px 0 0;border:var(--line);border-radius:var(--radius);background:var(--white)}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+th{font-family:var(--font-mono);font-weight:600;font-size:10px;text-transform:uppercase;text-align:left;padding:12px 12px;border-bottom:var(--line);vertical-align:bottom;background:var(--white)}
+td{padding:11px 12px;border-bottom:1px solid #E2E2E2;vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.name{font-weight:600}
+tr.mbm td{background:var(--citron);font-weight:600}
+tr.med td{background:#F2F2F0;font-weight:600}
+.note{font-family:var(--font-mono);font-size:11px;color:#333;margin:12px 0 0;line-height:1.6}
+.dark .note{color:var(--gray-dark)}
+.two{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:11px 0;border-top:1px solid #E2E2E2;font-size:15px}
+ul.clean li:first-child{border-top:none}
+ul.dots{margin:0 0 12px;padding-left:20px}ul.dots li{margin-bottom:8px}
+.dd{display:grid;gap:10px;margin-top:14px;grid-template-columns:1fr}
+@media(min-width:640px){.dd{grid-template-columns:1fr 1fr}}
+.dd>div{border:var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.dd .do{background:var(--lime)}.dd .dont{background:var(--pink)}
+.dd strong{display:block;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;margin-bottom:6px}
+.provisional{background:var(--citron);border:var(--line);border-radius:var(--radius);padding:18px 20px;margin:0 0 16px}
+.provisional p{margin:0;font-size:15px}.provisional p+p{margin-top:8px}
+.provisional strong{font-family:var(--font-mono);font-size:11px;text-transform:uppercase}
+.phase .when{font-family:var(--font-mono);font-size:11px;font-weight:600;text-transform:uppercase;color:var(--lime)}
+.phase h3{margin-top:8px}
+.chart{background:var(--white);border:var(--line);border-radius:var(--radius);padding:18px 16px 12px;overflow-x:auto}
+.chart svg{min-width:560px;width:100%}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;margin:10px 0 0}
+.legend i{display:inline-block;width:12px;height:12px;border:1px solid var(--ink);border-radius:3px;margin-right:6px;vertical-align:-2px}
+.companion{margin-top:8px}
+.companion a{display:block;color:var(--ink);font-weight:600;padding:10px 0;border-top:1px solid #E2E2E2;text-decoration:underline;text-underline-offset:3px}
+.companion a:first-of-type{border-top:none}
+.companion span.none{display:block;padding:10px 0;color:#333}
+footer{padding:36px 0 56px;font-size:13px;color:#333;background:var(--white)}
+footer p{margin:0 0 6px;max-width:80ch}
+footer .ft{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:var(--line);padding-top:14px;margin-top:18px}
+blockquote{margin:0;padding:12px 0;border-top:1px solid #E2E2E2;font-size:16px}
+blockquote:first-of-type{border-top:none}
+</style></head>
+<body class="">
+<div class="hero"><div class="wrap">
+<header class="top"><p class="wordmark">third.</p><p class="tagline">Commerce never sleeps.</p></header>
+<span class="pill p-white">Buyer persona</span>
+<h1>The INKEY List</h1>
+<p class="lede">Who buys the Neck Lift Stick and the Body Stick on TikTok Shop, what moves them, and what stops them. Built from purchase-side data only. December 2026.</p>
+</div></div>
+<section class="g-citron"><div class="wrap"><div class="provisional"><p><strong>Provisional.</strong> A full buyer persona runs on 75 top-selling videos and 1,500 or more mined buyer comments or written reviews. This one ran on 160 written reviews, mostly on competing neck creams because the neck stick had no reviews of its own at Nov 3, plus the opening lines of the top 20 INKEY videos and 229 selling neck stick videos, Aug 6 to Nov 3, 2026.</p><p>Treat the triggers and objections as directional. Refresh this page once the neck stick has its own reviews.</p></div></div></section><section class="g-white"><div class="wrap"><p class="eyebrow">Who they are</p><div class="card "><p>She is a woman in her mid-40s to late 60s who has started to notice her neck before her face. She describes crepey skin, a loose &ldquo;turkey neck&rdquo;, or a neck and d&eacute;colletage that changed after weight loss. Several reviewers name GLP-1 weight loss as the reason they went looking.</p><p>She already owns face skincare and has often tried a neck cream or a retinol before. Some say retinol irritated their skin. She shops on TikTok through deal and lifestyle creators her own age, and she buys when the creator shows her own neck and a coupon in the same video.</p><p>For the Body Stick the buyer is broader: anyone with bumps, ingrown hairs or body breakouts who wants a no-mess exfoliant. 1,369 of them hold an active subscription.</p></div></div></section><section class="g-lime"><div class="wrap"><p class="eyebrow">Purchase triggers, ranked</p><div class="card "><h3>1. She can see her own problem on someone else</h3><p class="meta">Videos that show the creator&rsquo;s own neck sell. Face-on-camera videos earned $21.97 per 1,000 views against $7.19 for faceless ones. Buyer language: &ldquo;Im 67 and this product has made a big difference in my neck and d&eacute;colletage.&rdquo;</p><h3>2. A deal she is told not to miss</h3><p class="meta">Coupon-led neck videos sell about 3 to 10 units per 1,000 views. The top opening line, a &ldquo;gatekeep&rdquo; hook, sold 11.37 units per 1,000 views. The price cut to $12.70 on Oct 25 lifted daily units to 654 on Oct 30.</p><h3>3. A life change she names</h3><p class="meta">Weight loss comes up in both reviews and hooks. &ldquo;&hellip;daily on my neck after glp1 weight loss.&rdquo; A selling hook opens: &ldquo;as a person who&rsquo;s lost 90 pounds, I have a loose turkey neck&hellip;&rdquo;</p><h3>4. A gentler option after retinol</h3><p class="meta">A selling hook speaks to women &ldquo;not happy with retinol neck sticks or neck serums&rdquo; and sold 4.66 units per 1,000 views. The stick format and a ceramide base answer that.</p><h3>5. Something easy to use every day</h3><p class="meta">Reviewers describe daily use. The stick goes on in upward strokes with no hands in a jar, which creators show on camera.</p></div></div></section><section class="g-turquoise"><div class="wrap"><p class="eyebrow">Top objections</p><div class="card "><h3>&ldquo;Will I actually see a difference?&rdquo;</h3><p class="meta">Doubt about results is the most common objection. &ldquo;I&rsquo;ve been using this product for 3 weeks already don&rsquo;t really see any difference.&rdquo; Content answers it with the creator&rsquo;s own timeframe and a close-up of her neck.</p><h3>&ldquo;What does it smell like?&rdquo;</h3><p class="meta">12 of 58 Dr.Melaxin neck cream reviews mention smell. Every neck stick video should say what the stick smells like.</p><h3>&ldquo;Will it irritate my skin?&rdquo;</h3><p class="meta">Buyers who left retinol products ask this. Creators answer with their own skin type and how often they use it, inside the listing&rsquo;s claims.</p><h3>&ldquo;Is this the real price?&rdquo;</h3><p class="meta">The stick lists at $17 and realized $9.49 a unit in the window. Deal-led buyers wait for a coupon. Content should call the coupon early.</p></div></div></section><section class="g-pink"><div class="wrap"><p class="eyebrow">The number one buyer question</p><div class="card "><h3>&ldquo;Does it really work on a sagging neck, and how long until I see it?&rdquo;</h3><p>This is a summary of the most common doubt in the reviews, written as one question. The neck stick had no reviews of its own to quote word for word at Nov 3.</p><p>Top content answers it in the first seconds: the creator shows her own neck, says how long she has used the stick, and shows the result in the same light. Videos that skip the timeframe leave the question open in the comments.</p></div></div></section><section class="g-lavender"><div class="wrap"><p class="eyebrow">Price tolerance</p><div class="card "><p>Neck buyers already pay $40 and more. Gopure&rsquo;s $40 cream sold 7,595 units in October. The neck stick sits at the low end of the set at list and lower still on sale.</p><div class="tw"><table><thead><tr><th class="">Product</th><th class="num">Price</th><th class="num">Oct units</th></tr></thead><tbody><tr class=""><td class="name">Dr.Melaxin Tech Neck Firming Set</td><td class="num">$42.40</td><td class="num">4,852</td></tr><tr class=""><td class="name">Gopure Neck Cream</td><td class="num">$40.00</td><td class="num">7,595</td></tr><tr class=""><td class="name">Z:SEA Peptide Neck Firming Cream</td><td class="num">$21.90</td><td class="num">1,371</td></tr><tr class=""><td class="name">Dr.Melaxin Necksphalt Neck Cream</td><td class="num">$17.60</td><td class="num">6,066</td></tr><tr class="mbm"><td class="name">INKEY Bio-Active Neck Lift Stick</td><td class="num">$17.00 list, $12.70 shown</td><td class="num">5,153</td></tr><tr class=""><td class="name">Aether &amp; Bloom Retinol Neck Stick</td><td class="num">$9.00 to $20.00</td><td class="num">3,198</td></tr></tbody></table></div><p style="margin-top:14px">The read: price is not what stops her. The stick has room to hold closer to its $17 list if content leads with the result and the timeframe, with coupons used for timed pushes.</p></div></div></section><section class="g-citron"><div class="wrap"><p class="eyebrow">Conversion efficiency against the set</p><div class="card "><p class="meta">Units sold per 1,000 views on each product&rsquo;s top 10 selling videos in INKEY&rsquo;s shop, Aug 6 to Nov 3, 2026. Organic and boosted views combined.</p><div class="stat-row"><span class="k">INKEY Bio-Active Neck Lift Stick</span><span class="v">3.91 units / 1K views</span></div><div class="stat-row"><span class="k">INKEY Glycolic Acid Body Stick</span><span class="v">0.61 units / 1K views</span></div><p style="margin-top:14px">The neck stick turns views into orders about six times as well as the Body Stick. Competitor top-10 rates were not pulled for this version. Add them when the persona is refreshed.</p></div></div></section><section class="g-white" style="padding-top:0"><div class="wrap"><div class="card companion"><h4 style="margin-top:0">Companion documents</h4><a href="inkey-tts-strategy.html">The INKEY List TikTok Shop Strategy</a><a href="inkey-creator-persona.html">The INKEY List Commerce Creator Persona</a><a href="brief-inkey.html">The INKEY List Informed Creative Brief</a></div></div></section>
+<footer><div class="wrap"><p>third. Buyer Persona. The INKEY List. December 1, 2026.</p><p>Sources: 160 written buyer reviews on INKEY and competing neck creams; opening lines of the top 20 INKEY videos and 229 selling neck stick videos, Aug 6 to Nov 3, 2026; TikTok Shop US marketplace data, October 2026.</p><p>GMV figures are gross TikTok-attributed GMV, not net revenue. Review count is written reviews only.</p>
+<div class="ft"><span>third. &middot; The INKEY List</span><span>Confidential &amp; Proprietary</span></div></div></footer>
+</body></html>

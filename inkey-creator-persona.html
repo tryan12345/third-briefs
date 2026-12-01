@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The INKEY List Commerce Creator Persona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--tomato:#F7674C;--citron:#F7FE9C;--lime:#B4EFA8;--turquoise:#C7EAEA;--pink:#E48CF9;--lavender:#BAB7F9;--warmgray:#CBCEC8;--plum:#841C46;--ink:#0A0A0A;--white:#FFFFFF;--gray:#6B6B6B;--gray-dark:#A8A8A8;--line:1.5px solid var(--ink);--radius:14px;--radius-pill:999px;--font-sans:'Inter Tight',Arial,sans-serif;--font-mono:'Martian Mono','Courier New',monospace;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:880px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+.wide .wrap{max-width:1180px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.wordmark{font-family:var(--font-sans);font-weight:700;font-size:24px;letter-spacing:-.02em;margin:0}
+.tagline{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.02em;margin:0}
+@media(max-width:639px){.tagline{display:none}}
+.hero{background:var(--tomato);padding-bottom:48px}
+.hero .pill{margin-top:44px}
+.hero h1{font-weight:400;letter-spacing:-.02em;line-height:1.03;font-size:clamp(40px,8vw,72px);margin:16px 0 0}
+.hero .lede{font-size:clamp(17px,2.2vw,20px);max-width:62ch;margin:18px 0 0}
+section{padding:48px 0}
+@media(min-width:640px){section{padding:64px 0}}
+.g-citron{background:var(--citron)}.g-lime{background:var(--lime)}.g-turquoise{background:var(--turquoise)}.g-pink{background:var(--pink)}.g-lavender{background:var(--lavender)}.g-warm{background:var(--warmgray)}.g-white{background:var(--white)}
+.dark{background:var(--ink);color:var(--white)}
+.eyebrow{font-family:var(--font-mono);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.02em;margin:0 0 12px}
+.dark .eyebrow{color:var(--lime)}
+h2.title{font-weight:400;letter-spacing:-.02em;line-height:1.08;font-size:clamp(28px,5vw,44px);margin:0 0 14px;max-width:24ch}
+.lede2{font-size:17px;max-width:66ch;margin:0 0 22px}
+.card{background:var(--white);border:var(--line);border-radius:var(--radius);padding:20px;margin:0 0 14px;color:var(--ink)}
+@media(min-width:640px){.card{padding:26px}}
+.card.ink{background:var(--ink);color:var(--white)}
+.dark .card{background:#141414;border-color:#3a3a3a;color:var(--white)}
+.card h3{font-family:var(--font-sans);font-weight:600;font-size:20px;line-height:1.25;letter-spacing:-.01em;margin:0 0 10px}
+.card h4{font-family:var(--font-mono);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.02em;margin:20px 0 8px;color:var(--gray)}
+.dark .card h4,.card.ink h4{color:var(--gray-dark)}
+.card p{margin:0 0 12px}.card p:last-child{margin-bottom:0}
+.meta{font-size:15px;color:#333}.dark .meta,.card.ink .meta{color:#CFCFCF}
+.pill{display:inline-block;font-family:var(--font-mono);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.02em;border:var(--line);border-radius:var(--radius-pill);padding:4px 12px;white-space:nowrap;background:var(--lavender);color:var(--ink)}
+.p-citron{background:var(--citron)}.p-lime{background:var(--lime)}.p-turq{background:var(--turquoise)}.p-pink{background:var(--pink)}.p-lav{background:var(--lavender)}.p-tomato{background:var(--tomato)}.p-white{background:var(--white)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media(min-width:1024px){.grid.c4{grid-template-columns:repeat(4,1fr)}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin:0 0 16px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--white);border:var(--line);border-radius:var(--radius);padding:16px}
+.stat .n{font-weight:600;font-size:clamp(24px,4vw,34px);letter-spacing:-.02em;line-height:1.05}
+.stat .l{font-family:var(--font-mono);font-size:10px;font-weight:600;text-transform:uppercase;margin-top:10px;line-height:1.5}
+.stat .n.hot{color:var(--tomato)}
+.stat-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #D9D9D9;font-size:15px}
+.stat-row:last-child{border-bottom:none}
+.stat-row .k{color:#333}.stat-row .v{font-weight:600;text-align:right}
+.metric{font-weight:600;font-size:clamp(36px,6vw,52px);letter-spacing:-.03em;line-height:1;margin:10px 0 8px;color:var(--tomato)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:4px 0 0;border:var(--line);border-radius:var(--radius);background:var(--white)}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+th{font-family:var(--font-mono);font-weight:600;font-size:10px;text-transform:uppercase;text-align:left;padding:12px 12px;border-bottom:var(--line);vertical-align:bottom;background:var(--white)}
+td{padding:11px 12px;border-bottom:1px solid #E2E2E2;vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.name{font-weight:600}
+tr.mbm td{background:var(--citron);font-weight:600}
+tr.med td{background:#F2F2F0;font-weight:600}
+.note{font-family:var(--font-mono);font-size:11px;color:#333;margin:12px 0 0;line-height:1.6}
+.dark .note{color:var(--gray-dark)}
+.two{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:11px 0;border-top:1px solid #E2E2E2;font-size:15px}
+ul.clean li:first-child{border-top:none}
+ul.dots{margin:0 0 12px;padding-left:20px}ul.dots li{margin-bottom:8px}
+.dd{display:grid;gap:10px;margin-top:14px;grid-template-columns:1fr}
+@media(min-width:640px){.dd{grid-template-columns:1fr 1fr}}
+.dd>div{border:var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.dd .do{background:var(--lime)}.dd .dont{background:var(--pink)}
+.dd strong{display:block;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;margin-bottom:6px}
+.provisional{background:var(--citron);border:var(--line);border-radius:var(--radius);padding:18px 20px;margin:0 0 16px}
+.provisional p{margin:0;font-size:15px}.provisional p+p{margin-top:8px}
+.provisional strong{font-family:var(--font-mono);font-size:11px;text-transform:uppercase}
+.phase .when{font-family:var(--font-mono);font-size:11px;font-weight:600;text-transform:uppercase;color:var(--lime)}
+.phase h3{margin-top:8px}
+.chart{background:var(--white);border:var(--line);border-radius:var(--radius);padding:18px 16px 12px;overflow-x:auto}
+.chart svg{min-width:560px;width:100%}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;margin:10px 0 0}
+.legend i{display:inline-block;width:12px;height:12px;border:1px solid var(--ink);border-radius:3px;margin-right:6px;vertical-align:-2px}
+.companion{margin-top:8px}
+.companion a{display:block;color:var(--ink);font-weight:600;padding:10px 0;border-top:1px solid #E2E2E2;text-decoration:underline;text-underline-offset:3px}
+.companion a:first-of-type{border-top:none}
+.companion span.none{display:block;padding:10px 0;color:#333}
+footer{padding:36px 0 56px;font-size:13px;color:#333;background:var(--white)}
+footer p{margin:0 0 6px;max-width:80ch}
+footer .ft{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:var(--line);padding-top:14px;margin-top:18px}
+blockquote{margin:0;padding:12px 0;border-top:1px solid #E2E2E2;font-size:16px}
+blockquote:first-of-type{border-top:none}
+</style></head>
+<body class="">
+<div class="hero"><div class="wrap">
+<header class="top"><p class="wordmark">third.</p><p class="tagline">Commerce never sleeps.</p></header>
+<span class="pill p-white">Commerce creator persona</span>
+<h1>The INKEY List</h1>
+<p class="lede">Which creators actually convert the Neck Lift Stick and the Body Stick, how to tier them, and how many exist. Built from seller-side data only. December 2026.</p>
+</div></div>
+<section class="g-citron"><div class="wrap"><p class="eyebrow">The pattern</p><div class="card "><h3>Deal and lifestyle accounts with 35 to 55+ audiences sell the neck stick. Beauty creators are a small share.</h3><p class="meta">Among the 164 creators who passed the gates for the October Top 100, only 9% were Beauty creators. Competitor neck creams show the same shape: 67% of the creators linked to Dr.Melaxin Necksphalt are classed as Other and 8% as Beauty. Face-on-camera neck videos earned $21.97 per 1,000 views against $7.19 for faceless ones.</p><h4>Dr.Melaxin Necksphalt linked creators by follower tier</h4><div class="stat-row"><span class="k">Under 1k</span><span class="v">4</span></div><div class="stat-row"><span class="k">1k to 5k</span><span class="v">201</span></div><div class="stat-row"><span class="k">5k to 10k</span><span class="v">333</span></div><div class="stat-row"><span class="k">10k to 50k</span><span class="v">397</span></div><div class="stat-row"><span class="k">50k to 100k</span><span class="v">38</span></div><div class="stat-row"><span class="k">100k and over</span><span class="v">73</span></div></div><div class="card "><h3>INKEY&rsquo;s neck stick roster was small and concentrated at Nov 3.</h3><div class="stat-row"><span class="k">Creators who had sold the neck stick</span><span class="v">68</span></div><div class="stat-row"><span class="k">Neck stick videos since the September launch</span><span class="v">393</span></div><div class="stat-row"><span class="k">Neck stick videos that sold at least once</span><span class="v">58%</span></div><div class="stat-row"><span class="k">Body Stick videos in the window</span><span class="v">882 (23% sold)</span></div><div class="stat-row"><span class="k">Posted videos per approved sample</span><span class="v">0.64</span></div></div><div class="card "><h3>Samples are the bottleneck. Approved creators post less than half the house rate.</h3><p class="meta">479 approved samples made 306 videos, 0.64 each against a house benchmark of about 1.5. 67 approved creators were overdue. Only 2% of open-plan requests were approved, and long-tail videos earned $5.33 each against $89 on the two sticks. Set the approval bar at $5K+ 30-day GMV and a 70%+ post rate.</p></div></div></section><section class="g-lime"><div class="wrap"><p class="eyebrow">Archetypes</p><div class="card "><span class="pill p-tomato">Priority 1</span><h3 style="margin-top:10px">A1. The Neck Storyteller</h3><p class="meta">Face on camera, her own neck and her own story. Current example: @annekoii, about 460k followers.</p><h4>Buyer trigger served</h4><p class="meta">The visible-neck trigger and the life-change trigger.</p><h4>Format</h4><p class="meta">Talks to camera with her neck in frame, names her age or weight-loss story in the first line, applies the stick in upward strokes and gives her timeframe.</p><h4>Proven in market</h4><p class="meta">@annekoii took $26.1K from seven neck stick videos.</p></div><div class="card "><span class="pill p-tomato">Priority 1</span><h3 style="margin-top:10px">A2. The Deal Caller</h3><p class="meta">High-cadence deal accounts with 45 to 55+ audiences. Current neck sellers in this mold run about 10k to 60k followers.</p><h4>Buyer trigger served</h4><p class="meta">The do-not-miss-this deal trigger.</p><h4>Format</h4><p class="meta">Coupon in the first line, product in hand, price shown, short runtime, several posts a week.</p><h4>Proven in market</h4><p class="meta">Coupon-led neck videos sell about 3 to 10 units per 1,000 views. @tinarene_1 took $8.0K and 807 units from one video posted Oct 23.</p></div><div class="card "><span class="pill p-tomato">Priority 1</span><h3 style="margin-top:10px">A3. The Neck Category Switcher</h3><p class="meta">Proven sellers of $17 to $42 neck creams who have never sold INKEY. On the Top 100 they mostly run 15k to 500k followers, with a few above 1M.</p><h4>Buyer trigger served</h4><p class="meta">The visible-neck trigger, with the gentler-than-retinol angle.</p><h4>Format</h4><p class="meta">Keep their existing neck-cream format and swap in the stick. Pitch on format and the 30% commission.</p><h4>Proven in market</h4><p class="meta">The Top 100 has 40 neck stick picks. 30 have never sold it, and most of those have sold Gopure, Dr.Melaxin or medicube neck creams.</p></div><div class="card "><span class="pill p-citron">Priority 2</span><h3 style="margin-top:10px">A4. The Close-up Body Seller</h3><p class="meta">Faceless skin close-ups that name the condition. Body Stick sellers in the window ranged from about 6k to 140k followers.</p><h4>Buyer trigger served</h4><p class="meta">The named-condition trigger for bumps, ingrown hairs and body breakouts.</p><h4>Format</h4><p class="meta">Tight close-up of the zone, the condition named on screen, the stick applied, then a later close-up.</p><h4>Proven in market</h4><p class="meta">Drove September. One @jopickz video reached 1.5M views and led a $33.3K Body Stick week. Quiet since.</p></div><div class="card "><span class="pill p-citron">Priority 2</span><h3 style="margin-top:10px">A5. The Spanish-Language Responder</h3><p class="meta">Spanish-language reply and stitch videos. Current examples run about 8k to 25k followers.</p><h4>Buyer trigger served</h4><p class="meta">Buyers asking in Spanish whether it works on their skin.</p><h4>Format</h4><p class="meta">Stitch or reply to a buyer comment, answer in Spanish, show the product working.</p><h4>Proven in market</h4><p class="meta">One Spanish-language creator took $15.9K on the Body Stick with stitch replies. Only 5 Spanish-language videos posted in 90 days. Recruit 8 to 12 together.</p></div></div></section><section class="g-turquoise"><div class="wrap"><p class="eyebrow">Sizing the hit list</p><div class="card "><p class="meta">Match method, Dec 1, 2026: creators who sold one of 20 competing neck, body-exfoliant or collagen-serum products, plus INKEY&rsquo;s own sellers of the three heroes. Gates: US audience, $5K+ GMV and 4+ videos in the last 28 days.</p><div class="stat-row"><span class="k">Candidates matched</span><span class="v">206</span></div><div class="stat-row"><span class="k">Passed the gates</span><span class="v">159</span></div><div class="stat-row"><span class="k">On the Top 100</span><span class="v">100</span></div><div class="stat-row"><span class="k">Top 100 already selling their recommended product</span><span class="v">21</span></div><div class="stat-row"><span class="k">Top 100 not yet activated on that product</span><span class="v">79</span></div><div class="stat-row"><span class="k">Creators who have sold the neck stick, Dec 1</span><span class="v">144</span></div><p style="margin-top:14px">The gap is recruiting. Four in five creators on the list have proven they can sell this kind of product and have not sold it for INKEY yet.</p></div></div></section><section class="g-pink"><div class="wrap"><p class="eyebrow">Commission and recruiting guidance</p><div class="card "><h3>INKEY pays more per neck sale than the creams these creators already sell.</h3><div class="stat-row"><span class="k">INKEY Neck Lift Stick</span><span class="v">$17.00 at 30% = $5.10 per sale</span></div><div class="stat-row"><span class="k">INKEY Neck Lift Stick on sale</span><span class="v">$12.70 at 30% = $3.81 per sale</span></div><div class="stat-row"><span class="k">Dr.Melaxin Necksphalt</span><span class="v">$17.60 at 15% = $2.64 per sale</span></div><div class="stat-row"><span class="k">Gopure Neck Cream</span><span class="v">$40.00 at 20% = $8.00 per sale</span></div><div class="stat-row"><span class="k">Dr.Melaxin Tech Neck Firming Set</span><span class="v">$42.40 at 15% = $6.36 per sale</span></div></div><div class="card "><h3>Recruit for the neck stick first, and approve against a written bar.</h3><ul class="dots"><li>Seed the neck recruits on the Top 100 before anyone else.</li><li>Lead the pitch with dollars per sale against the cream they already sell.</li><li>Approve requests at $5K+ 30-day GMV and a 70%+ post rate. Review daily so requests do not expire.</li><li>Follow up every approved creator who has not posted within three weeks.</li><li>Ship the creative brief with every approved sample.</li><li>Offer retainers to proven neck sellers once they post twice.</li><li>Recruit Spanish-language creators as a cohort of 8 to 12.</li></ul><p class="meta">Data note: follower ranges stand in for L1 to L7 tiers in this version.</p></div></div></section><section class="g-white" style="padding-top:0"><div class="wrap"><div class="card companion"><h4 style="margin-top:0">Companion documents</h4><a href="inkey-tts-strategy.html">The INKEY List TikTok Shop Strategy</a><a href="inkey-buyer-persona.html">The INKEY List Buyer Persona</a><a href="brief-inkey.html">The INKEY List Informed Creative Brief</a><a href="inkey-top-100-creators.html">The INKEY List Top 100 Commerce Creators</a></div></div></section>
+<footer><div class="wrap"><p>third. Commerce Creator Persona. The INKEY List. December 1, 2026.</p><p>Sources: INKEY shop creator and video data, Aug 6 to Nov 3, 2026, and Dec 1, 2026 for hit-list sizing; TikTok Shop US marketplace creator data for 20 competing products, Dec 1, 2026.</p><p>GMV figures are gross TikTok-attributed GMV, not net revenue. Follower ranges are used in place of L-tiers.</p>
+<div class="ft"><span>third. &middot; The INKEY List</span><span>Confidential &amp; Proprietary</span></div></div></footer>
+</body></html>
