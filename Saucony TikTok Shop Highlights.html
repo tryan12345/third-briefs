@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saucony TikTok Shop Highlights</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: simple client-facing read-out, high-level, every shoe clickable.
+   IDEA: a shoe wall: our shop, the TikTok trend, what to bring over, the pitch.
+   PICTURE: lifestyle vs running split bar with linked product lists.
+   COLOUR and TYPE: third. palette, tomato hero + nine-color strip, one pastel per section, Inter Tight + Martian Mono labels.
+   LAYOUT: hero, 4 bands, sources. Mobile-first single column. */
+:root{--tomato:#F7674C;--citron:#F7FE9C;--lime:#B4EFA8;--turq:#C7EAEA;--pink:#E48CF9;--lav:#BAB7F9;--warm:#CBCEC8;--plum:#841C46;--ink:#0A0A0A;--white:#fff;--gray:#6B6B6B;
+--line:1.5px solid var(--ink);--r:14px;--sans:'Inter Tight',Arial,sans-serif;--mono:'Martian Mono','Courier New',monospace;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+.band{padding:clamp(32px,5vw,64px) 0}
+.label{font:600 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.02em}
+.pill{display:inline-block;font:600 11px/1 var(--mono);text-transform:uppercase;border:var(--line);border-radius:999px;padding:6px 12px;background:var(--white);color:var(--ink);text-decoration:none}
+h1,h2,h3{font-weight:400;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,6.5vw,64px)}
+h2{font-size:clamp(28px,4.6vw,44px);margin:14px 0 10px}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}
+.sub{font-size:clamp(17px,2vw,20px);max-width:60ch}
+.card{background:var(--white);border:var(--line);border-radius:var(--r);padding:18px}
+.card.dark{background:var(--ink);color:var(--white)}
+.grid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:640px) and (max-width:999px){.grid.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.word{font:800 26px/1 var(--sans);letter-spacing:-.03em}
+.tag{display:none}@media(min-width:640px){.tag{display:block}}
+.hero{background:var(--tomato)}
+.strip{display:grid;grid-template-columns:repeat(9,1fr);height:12px;border-block:var(--line)}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.split{display:flex;height:84px;border:var(--line);border-radius:var(--r);overflow:hidden;margin:6px 0 16px}
+.split div{display:flex;flex-direction:column;justify-content:center;padding:0 16px}
+.split div+div{border-left:var(--line)}
+.split b{font:400 clamp(26px,4vw,36px)/1 var(--sans);letter-spacing:-.02em}
+.split small{font-size:13px}
+.row .nm a{font-weight:600}.row .col{font-size:13px;color:var(--gray);margin:-2px 0 4px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{font:600 11px/1.3 var(--mono);text-transform:uppercase;text-align:left;padding:10px 8px;border-bottom:var(--line)}td{padding:10px 8px;border-bottom:1px solid #0a0a0a26;vertical-align:top}td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:var(--line)}.stack td{border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font:600 10px/1.4 var(--mono);text-transform:uppercase;color:var(--gray)}}
+.caveat{background:var(--citron);border:var(--line);border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 12px}
+.links{display:flex;flex-wrap:wrap;gap:8px;align-self:stretch}.links a{flex:1 1 160px}
+ul.prods{list-style:none;margin:10px 0 0;padding:0}
+ul.prods li{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;padding:9px 0;border-top:1px solid #0a0a0a26;font-size:15px}
+ul.prods li:first-child{border-top:0}
+ul.prods a{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+ul.prods span{color:var(--gray);font-variant-numeric:tabular-nums}
+.rows{display:grid;gap:10px;margin-top:10px}
+.row .nm{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;font-size:15px;margin-bottom:4px}
+.row .nm b{font-weight:600}.row .nm span{color:var(--gray);font-variant-numeric:tabular-nums}
+.track{height:14px;border:var(--line);border-radius:999px;background:var(--white);overflow:hidden}
+.track i{display:block;height:100%}
+.note{font-size:13px;color:var(--gray);margin:10px 0 0}
+.sec-c{background:var(--citron)}.sec-l{background:var(--lime)}.sec-t{background:var(--turq)}
+.go{background:var(--lime)}.watch{background:var(--citron)}
+.trend .pill,.rec .pill{margin-bottom:10px}
+.trend p,.rec p{font-size:15px}
+.rec .price{font:400 28px/1 var(--sans);letter-spacing:-.02em;margin:8px 0 10px}
+.rec a.cta{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:6px;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-weight:600;font-size:15px}
+.rec{display:flex;flex-direction:column;align-items:flex-start}.rec a.cta{align-self:stretch}.rec .grow{flex:1}
+.quote{font-size:clamp(20px,2.6vw,26px);line-height:1.25;letter-spacing:-.01em;margin:0}
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+ol.steps li::before{content:counter(s);height:36px;display:grid;place-items:center;border:var(--line);border-radius:8px;background:var(--pink);font:600 13px var(--mono)}
+ul.tight{margin:0;padding-left:18px}ul.tight li{margin-bottom:6px}
+a{color:inherit}
+footer{background:var(--ink);color:var(--white);font-size:13px}
+footer .label{color:var(--lime)}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <header><div class="word">third.</div><div class="label tag">Commerce never sleeps.</div></header>
+    <div style="padding:clamp(20px,5vw,56px) 0 clamp(32px,5vw,56px)">
+      <span class="pill" style="background:var(--citron)">Saucony · TikTok Shop highlights · Dec 1, 2026</span>
+      <h1 style="margin:18px 0 14px">On TikTok, Saucony sells as a sneaker first.</h1>
+      <p class="sub">About two-thirds of our shop's sales come from lifestyle styles. TikTok's footwear trends point the same way: retro runners and all-day comfort. Below is what's selling, what's trending, what we'd add or reposition, and why.</p>
+      <nav class="toc">
+        <a class="pill" href="#shop">01 What's selling</a>
+        <a class="pill" href="#trend">02 TikTok trends</a>
+        <a class="pill" href="#add">03 The opportunity</a>
+        <a class="pill" href="#pitch">04 The strategy</a>
+      </nav>
+    </div>
+  </div>
+</section>
+<div class="strip" aria-hidden="true"><i style="background:var(--tomato)"></i><i style="background:var(--citron)"></i><i style="background:var(--lime)"></i><i style="background:var(--turq)"></i><i style="background:var(--pink)"></i><i style="background:var(--lav)"></i><i style="background:var(--warm)"></i><i style="background:var(--plum)"></i><i style="background:var(--ink)"></i></div>
+
+<section class="band" id="shop">
+  <div class="wrap">
+    <span class="pill" style="background:var(--lime)">01 · What's selling in our shop</span>
+    <h2>Lifestyle 68%, running 32%.</h2>
+    <p class="sub">The shop has done $13.8K and 245 units since launch. The lifestyle styles also make up 82% of units sold.</p>
+    <div class="split" role="img" aria-label="Lifestyle 68 percent of GMV, running 32 percent">
+      <div style="width:68%;background:var(--lime)"><span class="label">Lifestyle</span><b>68%</b><small>$9.4K · 201 units</small></div>
+      <div style="width:32%;background:var(--lav)"><span class="label">Running</span><b>32%</b><small>$4.4K · 44 units</small></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>Lifestyle styles selling</h3><ul class="prods" id="life"></ul></div>
+      <div class="card"><h3>Running styles selling</h3><ul class="prods" id="run"></ul></div>
+    </div>
+    <div class="card dark" style="margin-top:12px">
+      <span class="label" style="color:var(--lime)">Hero of the shop</span>
+      <p style="margin:8px 0 0">The <a href="https://www.tiktok.com/shop/pdp/1732627726120161628">ProGrid Omni 9</a> brings in 39% of all GMV, and 92% of its sales come from creator video. The top video, a "retro style with ProGrid cushioning" review by <a href="https://tiktok.com/@sole.scrubber/video/7709977177135025422">@sole.scrubber</a>, drove $2.1K and 21 units from 156K views.</p>
+    </div>
+    <p class="note">Cruva, our Saucony shop, Sep 1 – Nov 30, 2026. Product names link to each TikTok Shop listing. Styles with only a few dollars in sales are left off the lists.</p>
+  </div>
+</section>
+
+<section class="band sec-c" id="trend">
+  <div class="wrap">
+    <span class="pill" style="background:var(--lime)">02 · What's trending on TikTok</span>
+    <h2>TikTok buys footwear for style and comfort, not race-day specs.</h2>
+    <p class="sub">Across all of TikTok Shop, the top footwear sellers are clogs, comfort shoes and retro runners. Performance running shoes sell at a fraction of those numbers.</p>
+    <div class="grid g3" style="margin-top:16px">
+      <div class="card trend"><span class="pill go">Add to the shop</span><h3>Retro runners</h3><p>Chunky 90s and Y2K-style runners, often in silver, are 2026's top sneaker trend, led by the New Balance 9060 and 530, ASICS Gel-1130 and adidas Samba. Saucony makes this exact shoe in its lifestyle line, which saucony.com calls <a href="https://www.saucony.com/en/womens-lifestyle-1/">Originals</a> (filed under "Retro Tech Styles"). Ride Millennium, Shadow 6000 and Grid Jazz 9 come from that line, and they're the styles we recommend adding.</p></div>
+      <div class="card trend"><span class="pill watch">Reposition what we have</span><h3>All-day comfort</h3><p>Women's walking and slip-on comfort shoes are among TikTok Shop's biggest footwear sellers. Guide and Omni can lean into this with no new SKUs. We just change how affiliates pitch them: comfort, support and being on your feet all day.</p></div>
+      <div class="card trend"><span class="pill" style="background:var(--lav)">Keep a close eye on</span><h3>Performance running</h3><p>Running is smaller on TikTok Shop today, but that could change in the new year. New Year's resolutions and warmer spring and summer weather could bring more runners. We'll watch running styles like Endorphin Azura, Ride 19 and Triumph 24 closely, and lean in if demand starts to climb.</p></div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <h3>Top-selling footwear styles on TikTok Shop (US)</h3>
+      <p style="font-size:15px;margin:6px 0 0">Black-and-silver and white-and-silver are the top colorways in retro runners. That's the same silver look as our best-selling Omni 9 and most Ride Millennium colorways.</p>
+      <div class="rows" id="mkt"></div>
+      <p class="note">FastMoss, US TikTok Shop, lifetime GMV of the top listing for each style, pulled Dec 1, 2026. Style names link to the TikTok Shop listing. Top colors come from single-colorway listings. Clogs and walking shoes are sold as multi-color listings, so their color split isn't available.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec-l" id="add">
+  <div class="wrap">
+    <span class="pill" style="background:var(--pink)">03 · The opportunity</span>
+    <h2>Add retro runners, reposition comfort.</h2>
+
+    <h3 style="font-size:22px;margin:22px 0 4px">1. Bring over from saucony.com to TikTok Shop</h3>
+    <p style="font-size:15px">Add these now. They're trending, and they're built for lifestyle rather than running.</p>
+    <div class="grid g3" id="recs"></div>
+
+    <h3 style="font-size:22px;margin:32px 0 4px">2. Reposition what's already on TikTok Shop</h3>
+    <p style="font-size:15px">No new SKUs. Update the affiliate brief and creator outreach so these shoes are pitched for all-day comfort, not running.</p>
+    <div class="grid g2" id="repo"></div>
+  </div>
+</section>
+
+<section class="band sec-t" id="pitch">
+  <div class="wrap">
+    <span class="pill" style="background:var(--citron)">04 · The strategy</span>
+    <h2>Lean into lifestyle.</h2>
+    <div class="card" style="margin-top:16px"><span class="label">What we're doing</span><p class="quote" style="margin-top:10px">Two-thirds of our sales are lifestyle shoes. We'll add the retro lifestyle runners that are trending on TikTok, and reposition Guide and Omni for all-day comfort.</p></div>
+    <div class="card" style="margin-top:12px">
+      <h3>Why we recommend it</h3>
+      <ol class="steps" style="margin-top:14px">
+        <li><div><b>Our shoppers already buy lifestyle.</b> Lifestyle styles are 68% of GMV and 82% of units. The <a href="https://www.tiktok.com/shop/pdp/1732627726120161628">ProGrid Omni 9</a> alone is 39% of GMV.</div></li>
+        <li><div><b>Retro runners are TikTok's sneaker trend.</b> The top retro-runner listings have done $297K to $2.9M each. Performance runners have done $18K to $247K. Silver colorways lead.</div></li>
+        <li><div><b>Comfort sells, and our creators already say it.</b> Comfort shoes rank among TikTok's biggest footwear sellers, and our best Omni 9 videos lead with comfort.</div></li>
+      </ol>
+    </div>
+    <div class="card dark" style="margin-top:12px">
+      <span class="label" style="color:var(--lime)">What we're watching</span>
+      <p style="margin:8px 0 0">Performance running into the new year. New Year's resolutions and spring and summer running season could shift the trend toward runners. We'll track running sales in our shop and across TikTok Shop every month, and lean into Endorphin, Ride and Triumph if demand climbs.</p>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <h3>The data behind it</h3>
+      <div class="scroll" style="margin-top:8px">
+      <table class="stack">
+        <thead><tr><th>Point</th><th>Data</th><th>Source</th></tr></thead>
+        <tbody id="data"></tbody>
+      </table>
+      </div>
+      <p class="note">Still to get from Saucony: Ride Millennium inventory by size, details on the Jan 1 colorways, and sell-through for Shadow 6000 and Grid Jazz 9 Suede.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <span class="label">Sources</span>
+    <p style="margin-top:10px;max-width:none">Cruva (Saucony shop product sales, Sep 1 – Nov 30, 2026) · FastMoss (US TikTok Shop footwear search, Dec 1, 2026) · <a href="https://www.saucony.com/en/home">saucony.com</a> · <a href="https://www.marieclaire.com/fashion/spring-fashion/silver-sneakers-trend-spring-2026">Marie Claire on silver sneakers</a> · <a href="https://refinery29.com/en-us/sneaker-trends-spring-2026">Refinery29 on 2026 sneaker trends</a></p>
+    <p style="margin:0;color:#A8A8A8">Prepared by Third strategy · Confidential &amp; Proprietary</p>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'M':v>=1e3?'$'+(v/1e3).toFixed(1)+'K':'$'+Math.round(v);
+const pdp=id=>'https://www.tiktok.com/shop/pdp/'+id;
+const life=[['ProGrid Omni 9 (unisex)','1732627726120161628',5360,53],['Grid Legacy (unisex)','1732506870296383836',2778,124],['ProGrid Guide 7 (unisex)','1732595353735893340',498,12],['ProGrid Omni 9 (women’s)','1732506860679762268',280,3],['ProGrid Triumph 4 Chrome','1732595350476591452',223,2],['Grid Legacy (women’s)','1732506860501111132',190,4],['ProGrid Ride 1','1732823321121034588',105,1]];
+const run=[['Endorphin Azura (men’s)','1732823317286719836',1968,22],['Guide 19 (women’s)','1732595354255135068',836,8],['Endorphin Pro 5 (men’s)','1732823321437835612',700,5],['Endorphin Azura (women’s)','1732823318012924252',523,5],['Triumph 24 (women’s)','1732823321122214236',128,1],['Ride 19 (women’s)','1732595354210177372',109,1],['Ride 19 (men’s)','1732817064231539036',99,1]];
+const li=a=>a.map(([n,id,g,u])=>`<li><a href="${pdp(id)}">${esc(n)}</a><span>${money(g)} · ${u} unit${u>1?'s':''}</span></li>`).join('');
+document.getElementById('life').innerHTML=li(life);
+document.getElementById('run').innerHTML=li(run);
+const mkt=[
+ ['Suede clog','1729435479694873127','Clogs',5843285,'var(--pink)',''],
+ ['Crocs Dylan Platform clog','1729553403015566270','Clogs',5752196,'var(--pink)',''],
+ ['Women’s hands-free walking shoe','1730718391180497792','Comfort',4847260,'var(--turq)',''],
+ ['New Balance 9060','1731059434778497709','Retro runner',2888921,'var(--lime)','Top colors: Triple Black, Brown Sugar Latte, White Reflection'],
+ ['New Balance 530','1730843455865524661','Retro runner',2028871,'var(--lime)','Top colors: White / Silver Metallic, Pink Sugar / White'],
+ ['adidas Samba OG','1731897391642022325','Retro runner',721959,'var(--lime)','Top colors: Black / Silver, Maroon'],
+ ['ASICS Gel-1130','1732068855763996826','Retro runner',297170,'var(--lime)','Top colors: Black / Pure Silver, White / Pure Silver'],
+ ['HOKA Bondi (performance)','1730870360928654133','Running',246608,'var(--lav)','Top colors: Black, White / Pink Opal'],
+ ['Brooks Ghost 18 (performance)','1732518486536589765','Running',17947,'var(--lav)','']
+];
+const max=mkt[0][3];
+document.getElementById('mkt').innerHTML=mkt.map(([n,id,t,v,c,col])=>`<div class="row"><div class="nm"><a href="${pdp(id)}">${esc(n)}</a><span>${esc(t)} · ${money(v)}</span></div>${col?`<div class="col">${esc(col)}</div>`:''}<div class="track"><i style="width:${Math.max(1.5,v/max*100).toFixed(1)}%;background:${c}"></i></div></div>`).join('');
+const recs=[
+ ['Ride Millennium','$100','https://www.saucony.com/en/ride-millennium/58899U.html','Add first','Y2K mesh with metallic silver overlays, in silver colorways like Black / Silver and White / Silver. It’s the closest Saucony match to the silver retro-runner trend, at the same price as Grid Legacy, which already sells.','Heads up: Ride Millennium is on sale right now and many sizes are out of stock. New colorways launch Jan 1, so we should get it listed and creators seeded as soon as possible to build demand before the launch.'],
+ ['Shadow 6000','$130','https://www.saucony.com/en/shadow-6000/','Test now','A heritage 90s runner in the same lane as the New Balance 9060 and ASICS Gel-1130. It fits the "ultimate dad shoe" hook our creators already use for Omni 9. A GTX version ($160) is also available.',''],
+ ['Grid Jazz 9 Suede','$125','https://www.saucony.com/en/grid-jazz-9-suede/59934U.html','Test now','A suede-and-mesh retro trainer in neutral tones. It brings in the adidas Samba shopper and ties into the suede trend behind TikTok’s top-selling clogs.','']
+];
+document.getElementById('recs').innerHTML=recs.map(([n,p,u,pr,w,cav])=>`<div class="card rec"><span class="pill ${pr==='Add first'?'go':'watch'}">${esc(pr)}</span><span class="label" style="color:var(--gray)">Retro runner · Originals</span><h3 style="margin-top:6px">${esc(n)}</h3><div class="price">${esc(p)}</div><p class="grow">${esc(w)}</p>${cav?`<div class="caveat">${esc(cav)}</div>`:''}<a class="cta" href="${u}">View on saucony.com</a></div>`).join('');
+const repo=[
+ ['ProGrid Omni 9','Our top seller (39% of GMV). Keep the retro-style hook and add comfort: cushioning, breathable mesh and arch support for long days on your feet.',[['Unisex on TikTok Shop',pdp('1732627726120161628')],['Women’s on TikTok Shop',pdp('1732506860679762268')]]],
+ ['Guide 19','A stability shoe pitched today as a runner. Reposition it as the all-day walking and work shoe for nurses, teachers, retail and travel days. Women’s has sold $836, and men’s has 5.1K product views but no sales yet.',[['Women’s on TikTok Shop',pdp('1732595354255135068')],['Men’s on TikTok Shop',pdp('1732595348217893212')]]]
+];
+document.getElementById('repo').innerHTML=repo.map(([n,w,ls])=>`<div class="card rec"><span class="pill watch">Reposition · all-day comfort</span><h3>${esc(n)}</h3><p class="grow" style="margin-top:8px">${esc(w)}</p><div class="links">${ls.map(([t,u])=>`<a class="cta" href="${u}">${esc(t)}</a>`).join('')}</div></div>`).join('');
+const data=[
+ ['Shoppers buy lifestyle','Lifestyle is 68% of GMV ($9.4K) and 82% of units (201 of 245)','<a href="#shop">Our shop, Cruva</a>'],
+ ['Shoppers buy lifestyle','ProGrid Omni 9 is 39% of GMV ($5.4K), and 92% of it came from creator video','<a href="https://www.tiktok.com/shop/pdp/1732627726120161628">Omni 9 listing</a>'],
+ ['Shoppers buy lifestyle','Top video: $2.1K, 21 units and 156K views, built on a "retro style" hook','<a href="https://tiktok.com/@sole.scrubber/video/7709977177135025422">@sole.scrubber video</a>'],
+ ['Retro runners trend','New Balance 9060: $2.9M. New Balance 530: $2.0M','<a href="https://www.tiktok.com/shop/pdp/1731059434778497709">9060</a> · <a href="https://www.tiktok.com/shop/pdp/1730843455865524661">530</a>'],
+ ['Retro runners trend','adidas Samba OG: $722K. ASICS Gel-1130: $297K','<a href="https://www.tiktok.com/shop/pdp/1731897391642022325">Samba</a> · <a href="https://www.tiktok.com/shop/pdp/1732068855763996826">Gel-1130</a>'],
+ ['Retro runners trend','Performance runners, for comparison: HOKA Bondi $247K, Brooks Ghost 18 $18K','<a href="https://www.tiktok.com/shop/pdp/1730870360928654133">Bondi</a> · <a href="https://www.tiktok.com/shop/pdp/1732518486536589765">Ghost 18</a>'],
+ ['Retro runners trend','Silver sneakers are 2026’s standout sneaker trend','<a href="https://www.marieclaire.com/fashion/spring-fashion/silver-sneakers-trend-spring-2026">Marie Claire</a> · <a href="https://refinery29.com/en-us/sneaker-trends-spring-2026">Refinery29</a>'],
+ ['Comfort sells','Women’s hands-free walking shoe: $4.8M','<a href="https://www.tiktok.com/shop/pdp/1730718391180497792">Listing</a>'],
+ ['Comfort sells','Omni 9 creators lead with comfort: "most comfort you’ve ever had," "perfect everyday trainer"','<a href="https://tiktok.com/@thomas.ruster/video/7711677688406232333">@thomas.ruster</a> · <a href="https://tiktok.com/@futvollo/video/7712258338683211039">@futvollo</a>']
+];
+document.getElementById('data').innerHTML=data.map(([p,d,src])=>`<tr><td data-l="Point">${esc(p)}</td><td data-l="Data">${esc(d)}</td><td data-l="Source">${src}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
